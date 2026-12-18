@@ -73,5 +73,13 @@ window.FILES = [
     links: [
       { label: "Google Drive", url: "https://drive.google.com/file/d/1oiIyMeSv_-gBzHWCMPYLfjVCLW8VPfaj/view?usp=sharing" }
     ]
+  },
+    {
+    id: "mi-cc9-pro-port-draco",
+    category: "firmwares",
+    name: "MIUI 11.0.6.0 PUBCNXM for Mi CC9 Pro/Premium Edition(Note 10/Pro)",
+    links: [
+      { label: "Google Drive", url: "https://drive.google.com/file/d/1U_k2GbP7HOY6MGmGrxseU2FhPwW0ym7V/view?usp=sharing" }
+    ]
   }
 ];
