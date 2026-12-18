@@ -89,6 +89,5 @@ window.FILES = [
     links: [
       { label: "Google Drive", url: "https://drive.google.com/file/d/1lYDTkyNQmpPlTsLt9VBXDc8kxUhKupMR/view?usp=sharing" }
     ]
-  },
-  
+  }
 ];
