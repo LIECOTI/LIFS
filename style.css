@@ -1,0 +1,269 @@
+@font-face {
+  font-family: "Qualcomm Next";
+  src: url("fonts/QualcommNext.ttf") format("truetype");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Mi Sans";
+  src: url("fonts/MiSansLatin-Normal.ttf") format("truetype");
+  font-display: swap;
+}
+
+:root,
+html[data-theme="black"] {
+  --bg: #000000;
+  --fg: #e5e5e5;
+  --muted: #8a8a8a;
+  --border: #2a2a2a;
+  --link: #e5e5e5;
+  --link-hover: #ffffff;
+  --input-bg: #000000;
+  --btn-bg: #111111;
+  --btn-hover: #1f1f1f;
+}
+
+html[data-theme="white"] {
+  --bg: #ffffff;
+  --fg: #111111;
+  --muted: #555555;
+  --border: #c8c8c8;
+  --link: #111111;
+  --link-hover: #000000;
+  --input-bg: #ffffff;
+  --btn-bg: #f4f4f4;
+  --btn-hover: #e6e6e6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: "Mi Sans", system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+a {
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+a:hover {
+  color: var(--link-hover);
+}
+
+.wrap {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 20px 16px 32px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 12px;
+  margin-bottom: 20px;
+}
+
+.site-title {
+  margin: 0 0 8px;
+  font-family: "Qualcomm Next", "Mi Sans", system-ui, sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.site-title a {
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--muted);
+}
+
+nav a:hover,
+nav a.active {
+  color: var(--fg);
+  text-decoration: underline;
+}
+
+main {
+  flex: 1;
+}
+
+h1 {
+  font-family: "Qualcomm Next", "Mi Sans", system-ui, sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 14px;
+}
+
+h2 {
+  font-family: "Qualcomm Next", "Mi Sans", system-ui, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  margin: 20px 0 8px;
+}
+
+p {
+  margin: 0 0 12px;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.search-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.search-row input[type="text"] {
+  flex: 1;
+  min-width: 200px;
+}
+
+input[type="text"],
+select {
+  background: var(--input-bg);
+  color: var(--fg);
+  border: 1px solid var(--border);
+  padding: 6px 8px;
+  font-family: inherit;
+  font-size: 14px;
+  border-radius: 0;
+  outline: none;
+}
+
+input[type="text"]:focus,
+select:focus {
+  border-color: var(--fg);
+}
+
+button {
+  background: var(--btn-bg);
+  color: var(--fg);
+  border: 1px solid var(--border);
+  padding: 6px 12px;
+  font-family: inherit;
+  font-size: 14px;
+  border-radius: 0;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--btn-hover);
+  border-color: var(--fg);
+}
+
+.status {
+  margin: 0 0 14px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.file-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--border);
+}
+
+.file-item {
+  border-bottom: 1px solid var(--border);
+  padding: 10px 0;
+}
+
+.file-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px 12px;
+}
+
+.file-name {
+  font-family: "Qualcomm Next", "Mi Sans", system-ui, sans-serif;
+  font-weight: 700;
+  word-break: break-word;
+}
+
+.file-meta {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.file-note {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.file-links {
+  margin-top: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 13px;
+}
+
+.section-links {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  border-top: 1px solid var(--border);
+}
+
+.section-links li {
+  border-bottom: 1px solid var(--border);
+  padding: 8px 0;
+  display: flex;
+  justify-content: space-between;
+}
+
+.form-group {
+  margin-bottom: 14px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  max-width: 480px;
+}
+
+.empty {
+  color: var(--muted);
+  padding: 12px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+footer {
+  border-top: 1px solid var(--border);
+  margin-top: 28px;
+  padding-top: 12px;
+  font-size: 13px;
+  color: var(--muted);
+}

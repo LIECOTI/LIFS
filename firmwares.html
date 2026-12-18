@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="black">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Firmwares - Files</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("files_site_theme");
+        document.documentElement.setAttribute("data-theme", t === "white" ? "white" : "black");
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body data-category="firmwares">
+  <div class="wrap">
+    <header>
+      <div class="site-title"><a href="index.html">Files</a></div>
+      <nav>
+        <a href="index.html">All</a>
+        <a href="firmwares.html" class="active">Firmwares</a>
+        <a href="firehose.html">Firehose</a>
+        <a href="software.html">Software</a>
+        <a href="sources.html">Sources</a>
+        <a href="settings.html">Settings</a>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Firmwares</h1>
+      <div class="search-row">
+        <input id="search-input" type="text" aria-label="Search firmwares">
+        <button id="clear-search-btn" type="button">Clear</button>
+      </div>
+      <p id="search-status" class="status"></p>
+      <div id="file-list"></div>
+    </main>
+
+    <footer>
+      For questions about adding or downloading files tg: <a href="https://t.me/watermelons712" target="_blank" rel="noopener noreferrer">@watermelons712</a>
+    </footer>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
